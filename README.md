@@ -8,6 +8,6 @@ Abre `index.html` en un navegador o sirve la carpeta con cualquier servidor est�
 
 ## Publicación
 
-GitHub Actions publica `index.html`, `css/`, `js/` y `assets/` en GitHub Pages al actualizar la rama `main`.
+GitHub Pages sirve este sitio desde la raíz de la rama `main`.
 
 Las fotografías del catálogo son referenciales. Los precios en bolívares requieren conexión para consultar la tasa oficial BCV.
