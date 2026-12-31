@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fdf0d5">
+    <meta name="description" content="Carteras y accesorios Coach y Guess elegidos por Dionne. Un detalle, una actitud.">
+    <title>Dionne — Carteras con carácter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/productos.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#inicio" aria-label="Dionne, ir al inicio">
+        <span>Dionne</span>
+        <small>BY AND FOR ALL WOMEN</small>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#catalogo">Carteras</a>
+        <a href="#catalogo" data-brand-link="Coach">Coach</a>
+        <a href="#catalogo" data-brand-link="Guess">Guess</a>
+      </nav>
+      <div class="header-actions">
+        <label class="search-box">
+          <span class="sr-only">Buscar productos</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+          <input id="search-input" type="search" placeholder="Buscar" autocomplete="off">
+        </label>
+        <button class="icon-button cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carrito">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="icon-button menu-trigger" id="menu-trigger" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-star">✦</span> COLECCIÓN SELECCIONADA</p>
+          <h1>El encanto<br>está en <em>los detalles.</em></h1>
+          <p class="hero-description">Piezas que hablan de ti antes de que digas una palabra. Encuentra esa cartera que se siente como tuya.</p>
+          <a class="button button-dark" href="#catalogo">Descubrir colección <span aria-hidden="true">↗</span></a>
+          <div class="hero-caption"><span class="caption-line"></span> ELEGANCIA PARA LLEVAR</div>
+        </div>
+        <div class="hero-art" aria-label="Inspiración visual Dionne">
+          <div class="hero-image hero-image-back"><img data-hero-back src="assets/carteras/model-tan.jpg" alt="Cartera marrón, imagen referencial"></div>
+          <div class="hero-image hero-image-front"><img data-hero-front src="assets/carteras/model-green.jpg" alt="Cartera verde, imagen referencial"></div>
+          <div class="hero-roundel"><span>Una pieza<br>para siempre</span><b>✦</b></div>
+          <span class="hero-number" id="hero-number" aria-live="polite">01 / 02</span>
+          <div class="hero-feature" aria-live="polite">
+            <p class="eyebrow" id="hero-feature-eyebrow">COLOR CON CARÁCTER</p>
+            <h2 id="hero-feature-title">Un acento inesperado.</h2>
+            <p id="hero-feature-description">Una cartera especial puede cambiar todo el look. Encuentra la tuya en la colección.</p>
+            <a class="button button-dark hero-feature-link" href="#catalogo">Explorar carteras <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-carousel-controls" role="group" aria-label="Controles de inspiración">
+            <button type="button" class="hero-carousel-arrow" data-hero-step="-1" aria-label="Inspiración anterior">←</button>
+            <div class="hero-carousel-dots" role="group" aria-label="Elegir inspiración">
+              <button type="button" class="hero-carousel-dot active" data-hero-slide="0" aria-label="Ver inspiración 1" aria-pressed="true"></button>
+              <button type="button" class="hero-carousel-dot" data-hero-slide="1" aria-label="Ver inspiración 2" aria-pressed="false"></button>
+            </div>
+            <button type="button" class="hero-carousel-arrow" data-hero-step="1" aria-label="Siguiente inspiración">→</button>
+          </div>
+        </div>
+        <a class="hero-scroll" href="#catalogo"><span></span> DESLIZA PARA DESCUBRIR</a>
+      </section>
+
+      <section class="brand-strip" aria-label="Marcas disponibles">
+        <span>UNA SELECCIÓN CON CARÁCTER</span>
+        <button type="button" data-brand-button="Coach">COACH</button>
+        <i aria-hidden="true">✦</i>
+        <button type="button" data-brand-button="Guess">GUESS</button>
+        <span>CLÁSICOS QUE SE QUEDAN CONTIGO</span>
+      </section>
+
+      <section class="catalog-section section-wrap" id="catalogo">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">ELIGE TU PRÓXIMO FAVORITO</p>
+            <h2>La colección <em>Dionne</em></h2>
+          </div>
+          <p class="section-note">Diseños para acompañarte<br>en todos tus momentos.</p>
+        </div>
+        <div class="catalog-toolbar">
+          <div class="filter-tabs" role="group" aria-label="Filtrar por categoría">
+            <button type="button" class="filter-tab active" data-category="Todos">Todo <span>12</span></button>
+            <button type="button" class="filter-tab" data-category="Bandolero">Bandoleros</button>
+            <button type="button" class="filter-tab" data-category="Monederos">Monederos</button>
+            <button type="button" class="filter-tab" data-category="Clutch">Clutch</button>
+          </div>
+          <div class="catalog-controls">
+            <label class="select-control">Marca
+              <select id="brand-filter" aria-label="Filtrar por marca">
+                <option value="Todas">Todas</option>
+                <option value="Coach">Coach</option>
+                <option value="Guess">Guess</option>
+              </select>
+            </label>
+            <label class="select-control">Ordenar
+              <select id="sort-select" aria-label="Ordenar productos">
+                <option value="featured">Destacados</option>
+                <option value="low">Precio: menor a mayor</option>
+                <option value="high">Precio: mayor a menor</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div class="color-filter-row">
+          <span>COLOR</span>
+          <div id="color-filter" class="color-filter" role="group" aria-label="Filtrar por color">
+            <button class="color-filter-chip selected" type="button" data-color="Todos">Todos</button>
+            <button class="color-dot" type="button" data-color="Negro" style="--swatch:#252321" aria-label="Filtrar color negro" title="Negro"></button>
+            <button class="color-dot" type="button" data-color="Beige" style="--swatch:#c9ae8b" aria-label="Filtrar color beige" title="Beige"></button>
+            <button class="color-dot" type="button" data-color="Vino" style="--swatch:#780000" aria-label="Filtrar color vino" title="Vino"></button>
+            <button class="color-dot" type="button" data-color="Rosa" style="--swatch:#d6a0a4" aria-label="Filtrar color rosa" title="Rosa"></button>
+            <button class="color-dot" type="button" data-color="Crema" style="--swatch:#f2e7cb" aria-label="Filtrar color crema" title="Crema"></button>
+            <button class="color-dot" type="button" data-color="Rojo" style="--swatch:#c1121f" aria-label="Filtrar color rojo" title="Rojo"></button>
+            <button class="color-dot" type="button" data-color="Dorado" style="--swatch:#c7a86b" aria-label="Filtrar color dorado" title="Dorado"></button>
+            <button class="color-dot" type="button" data-color="Blanco" style="--swatch:#fffdf8" aria-label="Filtrar color blanco" title="Blanco"></button>
+            <button class="color-dot" type="button" data-color="Lila" style="--swatch:#a894bd" aria-label="Filtrar color lila" title="Lila"></button>
+          </div>
+          <span class="results-count" id="results-count">12 piezas</span>
+        </div>
+        <p class="catalog-note">Las fotografías son referenciales y no identifican un modelo o color exacto de Coach o Guess. Confirma la pieza disponible antes de comprar. <span aria-hidden="true">·</span> <button type="button" class="exchange-rate-status" id="exchange-rate-status" aria-live="polite">Dólar BCV: consultando…</button></p>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>No encontramos piezas con esos filtros. Prueba con otra búsqueda.</p>
+      </section>
+
+      <section class="service-bar" aria-label="Servicios de compra">
+        <div><span class="service-icon">✦</span><p><strong>Compra con confianza</strong><small>Atención cercana en cada pedido</small></p></div>
+        <div><span class="service-icon">↗</span><p><strong>Envíos nacionales</strong><small>Zoom · MRW · Tealca</small></p></div>
+        <div><span class="service-icon">♡</span><p><strong>Elige cómo pagar</strong><small>Pago Móvil · Efectivo · Binance</small></p></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark wordmark-footer" href="#inicio"><span>Dionne</span><small>BY AND FOR ALL WOMEN</small></a>
+      <p>Demasiado diosa para pasar desapercibida.</p>
+      <span class="footer-copy">© <span id="current-year"></span> DIONNE · VENEZUELA</span>
+    </footer>
+
+    <div class="overlay" id="overlay" hidden></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Tu carrito" aria-hidden="true">
+      <div class="drawer-header">
+        <div><p class="eyebrow">TU SELECCIÓN</p><h2>Tu carrito <span id="drawer-count">(0)</span></h2></div>
+        <button type="button" class="close-button" data-close aria-label="Cerrar carrito">×</button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-empty" id="cart-empty">
+        <span aria-hidden="true">✦</span>
+        <p>Tu próxima pieza favorita<br>te está esperando.</p>
+        <button class="text-link" type="button" data-close>Explorar colección ⟶</button>
+      </div>
+      <div class="cart-summary" id="cart-summary" hidden>
+        <div class="summary-row"><span>Subtotal</span><strong id="cart-subtotal-usd"></strong></div>
+        <div class="summary-row summary-secondary"><span>Equivalente en bolívares</span><strong id="cart-subtotal-ves"></strong></div>
+        <p class="cart-hint">El costo de envío se confirma al coordinar tu pedido.</p>
+        <button class="button button-dark button-wide" id="checkout-trigger" type="button">Continuar con mi pedido <span>→</span></button>
+      </div>
+    </aside>
+
+    <dialog class="product-dialog" id="product-dialog" aria-label="Detalle del producto">
+      <button class="close-button dialog-close" type="button" data-dialog-close aria-label="Cerrar detalle">×</button>
+      <div id="product-dialog-content"></div>
+    </dialog>
+
+    <dialog class="image-zoom-dialog" id="image-zoom-dialog" aria-label="Ampliar fotografía del producto">
+      <button class="close-button dialog-close" type="button" data-dialog-close aria-label="Cerrar ampliación">×</button>
+      <div class="zoom-toolbar">
+        <span>VISTA AMPLIADA</span>
+        <div><button type="button" id="zoom-out" aria-label="Reducir zoom">−</button><span id="zoom-level">100%</span><button type="button" id="zoom-in" aria-label="Aumentar zoom">+</button></div>
+      </div>
+      <div class="image-zoom-frame" id="image-zoom-frame"><img id="image-zoom-target" alt="Fotografía ampliada de la cartera"></div>
+    </dialog>
+
+    <dialog class="checkout-dialog" id="checkout-dialog" aria-labelledby="checkout-title">
+      <button class="close-button dialog-close" type="button" data-dialog-close aria-label="Cerrar compra">×</button>
+      <div class="checkout-content">
+        <div class="checkout-heading">
+          <p class="eyebrow">CASI TUYA</p>
+          <h2 id="checkout-title">Completa tu pedido</h2>
+          <p>Déjanos estos datos y coordinamos contigo por WhatsApp.</p>
+        </div>
+        <form id="checkout-form">
+          <div class="form-grid">
+            <label>Nombre y apellido<input name="name" autocomplete="name" required placeholder="Tu nombre"></label>
+            <label>Teléfono de contacto<input name="phone" type="tel" autocomplete="tel" required placeholder="0412 000 0000"></label>
+            <label>Ciudad / estado<input name="city" autocomplete="address-level2" required placeholder="Ej. Valencia, Carabobo"></label>
+            <label>Método de entrega
+              <select name="delivery" id="delivery-select" required>
+                <option value="">Selecciona una opción</option>
+                <option>Delivery local / entrega personal</option>
+                <option>Envío nacional — Zoom</option>
+                <option>Envío nacional — MRW</option>
+                <option>Envío nacional — Tealca</option>
+                <option>Retiro en tienda</option>
+              </select>
+            </label>
+            <label class="full-field">Dirección o punto de referencia<textarea name="address" rows="2" placeholder="Indica la dirección para delivery o retiro"></textarea></label>
+            <label class="full-field">Método de pago
+              <select name="payment" required>
+                <option value="">Selecciona una opción</option>
+                <option>Pago Móvil</option>
+                <option>Efectivo contra entrega</option>
+                <option>Binance (USDT)</option>
+              </select>
+            </label>
+          </div>
+          <div class="checkout-total">
+            <span>Total estimado <small>(sin envío)</small></span>
+            <strong><span id="checkout-total-usd"></span><small id="checkout-total-ves"></small></strong>
+          </div>
+          <p class="payment-note">El equivalente en Bs. usa la tasa oficial BCV consultada. Si no está disponible, confirma el monto antes de pagar. Los datos de pago se coordinan al confirmar.</p>
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+          <button class="button button-dark button-wide" type="submit">Preparar pedido por WhatsApp <span>↗</span></button>
+        </form>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
